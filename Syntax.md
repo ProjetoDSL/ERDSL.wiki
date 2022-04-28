@@ -2,7 +2,7 @@ Any model in ERtext is divided into three blocks, which behave like containers. 
 
 ***
 
-## Generate command
+## Generate Command
 
 In its header there is still the optional Generate command that indicates which artifacts should be generated. If the command is omitted, all artifacts will be generated at once (default behavior).
 
